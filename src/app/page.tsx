@@ -40,6 +40,12 @@ export default function SubjectGatePage() {
           Enter English
         </p>
       </Link>
+      <Link
+        href="/jiaozhi"
+        className="fixed top-2.5 right-3 z-20 text-[11px] leading-none font-normal text-board-foreground/35 underline-offset-2 hover:text-board-foreground/75 hover:underline focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-board-foreground/50"
+      >
+        教资
+      </Link>
     </main>
   );
 }
